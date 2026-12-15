@@ -14,8 +14,9 @@ Writing is mostly thinking. I build content teams and processes where people set
 
 ## Target roles
 
-Lead roles only. Not individual writer or editor roles, even senior ones.
+Lead roles only. Not individual writer or editor roles, even senior ones. Reporting to a founder or senior leader.
 
+- **Marketing:** Head of Marketing, Director of Marketing, Marketing Manager, Marketing Strategist
 - **Content marketing:** Head of Content, Director of Content, Content Marketing Lead, Editorial Director, Managing Editor (when it leads the program)
 - **Executive communications:** Director or Head of Executive Communications, thought leadership lead, executive ghostwriter at the leadership level
 - **Narrative and strategic communications:** senior advisory roles that shape a leader's story, such as investor narratives, messaging systems, and board communications. Example: [Senior Director, Narrative Advisory at Storied](https://www.storiedinc.com/careers/senior-director-narrative-advisory)
