@@ -2,6 +2,9 @@
 
 Corrections and decisions, newest first. These override the resume, older cover letters, and any other file in this repo. When you add an entry, fix every file it makes untrue.
 
+## 2026-12-14: Animalz titles
+**Correction:** My Animalz titles, in order, were Content Marketing Editor, Lead Editor, and Head of Content Quality. Not "Head of Content" or "Director of Quality Content," which appear in older resumes and letters.
+
 ## 2026-12-14: New goal: content marketing and executive communications
 **Decision:** Stop targeting executive assistant, chief of staff, founder's associate, and business operations roles. Target lead roles in content marketing, executive communications, and narrative or strategic communications instead. Lead roles only.
 **Also:** The West Coast is no longer a requirement. Any company works if the hours work from Hawaii; most roles only need partial overlap. The "work behind the work" angle is retired.

@@ -9,7 +9,9 @@ Former agency Managing Director and Head of Content at a Y Combinator startup, w
 ## Roles
 
 ### Freelance Writer and Editor: remote, Lahaina, HI (January 2024 to present)
-- Write and edit sponsored content in *The Chronicle of Philanthropy* and *The Chronicle of Higher Education* for tech companies like Google and Workday.
+- Write sponsored content for *The Chronicle of Higher Education*, turning virtual forums with university leaders into webinar landing pages and downloadable key-takeaways reports for sponsors including Google, Workday, and Siteimprove.
+- Edit sponsored content for *The Chronicle of Philanthropy* for sponsors including Amazon Business and The Allstate Foundation, on topics such as restricted-fund compliance for lean nonprofit teams and donor-advised funds.
+- Explain technical and regulatory topics for nontechnical decision-makers, including new federal web-accessibility requirements for colleges and using data and AI to support students.
 - Rebuilt a local nonprofit's website and helped homeowners navigate the rebuilding process after the 2023 Lahaina wildfires.
 
 ### Craze, Managing Director: remote, NYC (January to July 2023)
@@ -19,15 +21,16 @@ Former agency Managing Director and Head of Content at a Y Combinator startup, w
 - **Do not claim:** overseeing day-to-day operations. See [the Craze story](stories/craze-a-hard-seven-months.md).
 
 ### Sphere, Head of Content: remote, San Francisco (May to December 2022)
-Sphere was a Y Combinator startup offering live online courses for tech professionals.
+Sphere was a Y Combinator startup that ran live, multi-week cohorts for tech professionals, taught by industry experts on technical topics such as time-series forecasting and recommender systems.
+- Published blog articles comparing Sphere's courses with other online courses.
 - Led the creation of live online course content and content marketing.
 - Over three months after identifying and segmenting the target audience, grew social media engagement by 10% and exceeded the course applicability score target by 4% and consistency scores by 10%.
 - Over two months and without paid media, drove 38% of new users to the website via organic search, organic social, and social referrals; 8% became leads, and 27% of leads converted.
 - Story: [the content flywheel](stories/sphere-content-flywheel.md).
 
 ### Animalz: remote, NYC (January 2019 to April 2022)
-Titles held: Lead Editor, Head of Content, and Director of Quality Content.
-- Built the editorial process behind content for 200+ B2B clients, supporting a period when revenue tripled to nearly $12M.
+Titles held, in order: Content Marketing Editor, Lead Editor, Head of Content Quality.
+- Built the editorial process behind SEO and thought leadership content for 200+ B2B clients, supporting a period when revenue tripled to nearly $12M.
 - Created templates, checklists, and training resources that reduced oversight and increased team efficiency.
 - Designed the team structure, career paths, and performance evaluations for editors, researchers, and writers.
 - Launched the agency's first intern program, which filled 50% of editorial hiring needs over two years.
@@ -36,7 +39,7 @@ Titles held: Lead Editor, Head of Content, and Director of Quality Content.
 
 ### Freelance Writer and Strategist: remote (September 2016 to February 2019)
 - Worked alongside the founder of The Social Institute from the company's start; co-wrote the company's mission, vision, and values.
-- Wrote in the founder's voice for published thought leadership, building trust to represent leadership externally.
+- Ghostwrote the founder's thought leadership, published in *The Washington Post* and on Today.com.
 - Ran website and social media content; built exclusive customer content that drove 32% of sign-ups within six months of launch.
 
 ### McKinney, Brand Journalist/Editor: Durham, NC (August 2009 to August 2016)

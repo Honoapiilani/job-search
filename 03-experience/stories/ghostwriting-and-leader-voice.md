@@ -6,7 +6,7 @@
 - **Woodland Hills (2004 to 2005):** As a marketing writer, ghostwrote the first draft of a book by Gregory A. Boyd that became an Amazon bestseller.
 - **McGladrey:** Ghostwrote or edited white papers, articles, and presentations for technology consultants.
 - **McKinney:** Wrote thought leadership for agency leaders, published in *Ad Age* and *Adweek*.
-- **The Social Institute:** Wrote in the founder's voice for published thought leadership.
+- **The Social Institute:** Ghostwrote the founder's thought leadership, published in *The Washington Post* and on Today.com.
 
 ## Use it for
 - "Can you write in my voice?"
