@@ -5,8 +5,8 @@
 ## The role
 
 - **Work arrangement:** 100% remote. Full-time, part-time, or contract.
-- **Who I support:** a founder or senior leader, ideally on the West Coast.
-- **Target titles:** Executive Assistant, Chief of Staff, Founder's Associate, Business Operations.
+- **Who I report to:** a founder or senior leader, ideally on the West Coast.
+- **Target titles:** Marketing Manager, Head of Marketing, Director of Marketing, Marketing Strategist, Head of Content, Director of Content
 - **Company stage:** any. Early-stage startups, where the role can grow, are a good fit, but later-stage and established companies are not a weaker fit just because of their stage. (Changed Nov 18, 2026. See the decision log.)
 
 ## My angle
