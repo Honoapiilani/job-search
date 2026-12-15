@@ -2,6 +2,8 @@
 
 Sample deliverables I made during my search, usually sent as a follow-up about a week after applying. Each one was built for a specific leader to show the work instead of describing it.
 
+*These samples come from the earlier phase of my search, when I was targeting executive assistant roles. They still show how I plan, organize, and write for a leader. Content marketing samples are next. See [`../MISSING.md`](../MISSING.md).*
+
 These are samples, not records of past jobs. Flight numbers, hotels, and confirmation codes in the itinerary are placeholders.
 
 | Sample | What it shows |

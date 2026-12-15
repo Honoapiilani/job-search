@@ -1,6 +1,6 @@
 # Tying team goals to leadership's goals (Animalz)
 
-**Tags:** KPIs, alignment, chief of staff, managing people, explaining strategy
+**Tags:** KPIs, alignment with leadership, managing people, explaining strategy
 
 ## The problem
 A fast-growing team can lose sight of how its daily work connects to what leadership cares about.
@@ -12,7 +12,7 @@ I set KPIs for myself and my department based on the C-suite's goals. My team's 
 My team and I had a clear sense of focus and stayed aligned with leadership as priorities shifted.
 
 ## Use it for
-- "How would you keep a team aligned with the CEO's priorities?" (A core chief of staff question.)
+- "How would you keep a content team aligned with the CEO's priorities?"
 - Tracking whether a company is on track to meet its goals
 - Managing people and caring about their growth
 - Explaining strategy to a team

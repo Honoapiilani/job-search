@@ -4,7 +4,7 @@ Read this file first, every time. Then read [`INDEX.md`](INDEX.md) to find what 
 
 ## Who I am
 
-Gail Marie, based in Lahaina, Maui, on Hawaii time (HST, no daylight saving). I'm moving into executive support work after years in and around the leadership seat. See [`03-experience/career-timeline.md`](03-experience/career-timeline.md).
+Gail Marie, based in Lahaina, Maui, on Hawaii time (HST, no daylight saving). I lead content marketing and write for and as leaders. I'm looking for a remote lead role in content marketing or executive communications. See [`01-goals/what-im-looking-for.md`](01-goals/what-im-looking-for.md), [`01-goals/ai-in-content-manifesto.md`](01-goals/ai-in-content-manifesto.md), and [`03-experience/career-timeline.md`](03-experience/career-timeline.md).
 
 ## Order of truth
 
@@ -31,8 +31,9 @@ Older letters and resumes contain wording I've since corrected. Never copy a cla
 
 See [`01-goals/what-im-looking-for.md`](01-goals/what-im-looking-for.md). In short:
 
-- **Flag:** roles that need Eastern business hours (that means starting around 3-4 AM my time).
-- **Flag or skip:** on-site or hybrid roles; companies whose product replaces human connection (AI companions and similar); postings that ask for specific colleges; likely scams.
+- **Lead roles only** in content marketing, executive communications, or narrative and strategic communications.
+- **Flag:** roles that need a full Eastern business day (that means starting around 3-4 AM my time). Partial overlap is fine.
+- **Flag or skip:** content machines (AI drafting and editing content aimed mainly at search engines and AI tools rather than people); on-site or hybrid roles; companies whose product replaces human connection (AI companions and similar); postings that ask for specific colleges; likely scams.
 - **Be honest:** if a role is a weak fit, say why.
 
 ## How to help

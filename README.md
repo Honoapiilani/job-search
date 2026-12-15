@@ -5,7 +5,7 @@ This repository is the context layer I use to work with AI on my job search. It 
 I built it for two reasons:
 
 1. **Consistency.** Every time I ask an AI to draft a cover letter, prep me for an interview, or score a job lead, it should start from the same facts, follow the same rules, and sound like me. Without a shared source of truth, each chat starts from scratch and drifts.
-2. **Proof.** I'm looking for a role as an executive assistant, chief of staff, or founder's associate. Building a leader's "second brain" (the guardrails, examples, goals, and decisions that let a team and its AI tools work the same way) is part of that job now. This repo shows how I'd approach it, using my own career as the test case.
+2. **Proof.** I'm looking for a lead role in content marketing or executive communications. A content team that uses AI well needs a shared context layer: the strategy, voice, guardrails, examples, and decisions that keep every draft on track, whoever (or whatever) writes it. This repo shows how I'd build one, using my own career as the test case. My [AI in content manifesto](01-goals/ai-in-content-manifesto.md) explains where I draw the lines.
 
 ## How it's organized
 
