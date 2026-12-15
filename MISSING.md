@@ -3,7 +3,7 @@
 Things that belong in this second brain but aren't here yet.
 
 ## To add
-- [ ] **My AI in content manifesto.** My north star for how I think about AI and writing. It should live in `01-goals/`.
+- [x] **My AI in content manifesto.** Added to `01-goals/`.
 - [ ] **The three articles** my mentor recommended on building a context layer, with notes on what I took from each.
 - [ ] **The Social Institute story** as its own file in `03-experience/stories/` (co-writing mission and values, founder's voice, the 32% sign-ups result).
 - [ ] **Two more work samples:** the hospitality meeting brief and the government-software meeting brief.

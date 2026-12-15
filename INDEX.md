@@ -13,6 +13,7 @@ Every file in this repository. Start with [`CLAUDE.md`](CLAUDE.md) for the rules
 | File | What it's for |
 | --- | --- |
 | [what-im-looking-for.md](01-goals/what-im-looking-for.md) | Target roles, fit criteria, hours, flags |
+| [ai-in-content-manifesto.md](01-goals/ai-in-content-manifesto.md) | My north star for how AI and people should work together on content |
 
 ## 02 Voice
 | File | What it's for |
