@@ -14,7 +14,7 @@ Ask AI for a strategy and you'll get the average of every strategy it has ever r
 This is where AI earns its monthly fee. It can check whether a draft actually serves the strategy, says what we meant to say, sounds like us, and speaks to the audience it's meant to reach. It can catch the typo, question the fact, and flag where we drifted. Proofreading, fact-checking, and alignment. That's the job.
 
 ## 4. No flattery.
-Sometimes my ideas are bad. Often they're predictable. A tool that tells everyone they're brilliant is useless. When I ask for feedback, I'd prefer to receive questions, not answers. Help me think through my OWN feedback.
+Sometimes my ideas are bad. Often they're predictable. A tool that tells everyone they're brilliant is unhelpful.
 
 ## 5. Fewer answers, better questions.
 The best thing AI can do for my work is make me think harder. What am I assuming? Who haven't I considered? What's the braver version of this? I'd rather leave a session with one sharper question than ten tidy answers.
