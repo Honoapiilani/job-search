@@ -2,6 +2,9 @@
 
 Corrections and decisions, newest first. These override the resume, older cover letters, and any other file in this repo. When you add an entry, fix every file it makes untrue.
 
+## 2026-12-16: Lead age and what counts as a gap
+**Decision:** Skip job postings more than 30 days old (was 60). A gap is only something a job posting requires or prefers. Never flag anything else as a gap.
+
 ## 2026-12-14: Animalz titles
 **Correction:** My Animalz titles, in order, were Content Marketing Editor, Lead Editor, and Head of Content Quality. Not "Head of Content" or "Director of Quality Content," which appear in older resumes and letters.
 
@@ -17,6 +20,7 @@ Corrections and decisions, newest first. These override the resume, older cover 
 
 ## 2026-11-29: What counts as a gap
 **Decision:** A gap is only something a job posting actually requires or mentions. Never flag anything else as a gap, including marketing analytics dashboards.
+*Updated Dec 16, 2026: a gap is now something a posting requires or prefers.*
 
 ## 2026-11-29: KPIs are a strength
 **Decision:** I'm very familiar with KPIs. I set department KPIs from C-suite goals at Animalz and built staffing models. Tracking whether a company is on track to meet its goals is a strength, not a gap.

@@ -2,7 +2,9 @@
 
 A scheduled AI task runs every morning at 6:00 AM Hawaii time. It searches for roles, filters and scores them against my rules, and adds the good ones to my Leads Inbox in Notion. This is a summary of how it works; the full prompt lives in my private Notion setup page.
 
-*Updated Dec 14, 2026 for the new goal. The searches below target lead roles in content marketing and executive communications. The live prompt in Notion still needs the same update.*
+*Updated Dec 14, 2026 for the new goal. The searches below target lead roles in content marketing and executive communications.*
+
+*Updated Dec 16, 2026: the live scheduled task and the copy in Notion now match this file, and the task reads its rules from this repository and the lead-triage skill.*
 
 ## Goal
 Every day, find companies and leaders hiring someone to lead content marketing, executive communications, or narrative work. Get notified, with direction on how to proceed: cover letter angle, projects to include, and possible intros.
@@ -26,7 +28,7 @@ Searches limited to the past week, across:
 - Products that replace human connection
 - Individual writer or editor roles, even senior ones (lead roles only)
 - Content machines: programs where AI does most of the drafting and editing for search engines and AI tools rather than people
-- More than 60 days old
+- More than 30 days old
 - Asks for applicants from certain colleges
 
 ## Step 3: Flag, don't skip
@@ -45,4 +47,3 @@ How many results it reviewed, how many companies it checked, how many leads it a
 
 ## What I'd change next
 - Review after the first weeks: are the leads real and well scored?
-- Point the task at this repository's `CLAUDE.md` and goals file instead of repeating the rules inside the prompt, so there's one source of truth.

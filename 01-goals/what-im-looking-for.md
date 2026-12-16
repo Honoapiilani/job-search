@@ -51,7 +51,7 @@ Any company is fine as long as the hours work from Hawaii. Most roles only need 
 
 ## Honest gaps
 
-A gap only counts if a posting asks for it.
+A gap only counts if a posting requires or prefers it.
 
 - **AI writing platforms like Writer or Copy.ai:** I haven't used them. If a posting asks, say so plainly: I use Claude, Dia, and Make every day and wrote an agency's first AI guidelines. Learning another platform is quick. Knowing what AI shouldn't do is the harder part.
 - **Marketing analytics dashboards:** I'm not the person who builds SEO or social dashboards. I take what they show, ask why, and turn it into a plan. Raise this only if a posting asks for analytics.

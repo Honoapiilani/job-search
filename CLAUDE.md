@@ -23,7 +23,7 @@ Older letters and resumes contain wording I've since corrected. Never copy a cla
 3. **Don't say I ran or helped run day-to-day operations at Craze.** I didn't. See the decision log.
 4. **My Craze title was Managing Director**, not General Manager.
 5. **Don't feature my McGladrey administrative assistant role** in stories, intros, or letters.
-6. **A gap is only something a job posting actually requires or mentions.** Never flag anything else as a gap.
+6. **A gap is only something a job posting requires or prefers.** Never flag anything else as a gap.
 7. **Don't criticize former leaders or employers**, even when asked about hard exits. Stick to facts about fit.
 8. **If a role asks for something I don't have, say so plainly** and suggest an honest way to handle it.
 
